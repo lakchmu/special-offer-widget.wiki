@@ -1,4 +1,4 @@
-# You can use these classes to write your styles
+You can use these classes to write your styles
 ## Default view
 * _tbf-so-special-offers_ -             class of root widget element
 * _tbf-so-offer_ -                      class of container with offer
