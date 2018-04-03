@@ -22,4 +22,4 @@ Additional classes for the Carousel view
 * `tbf-so-offer-list` -                      class of container with offer list
 * `tbf-so-carousel-indicators` -             class of container with indicators
 * `tbf-so-carousel-indicator` -              class of indicator
-* `tbf-so-arrow"` - class of arrows. Attribute "data-direction" is set to "to-left" for the left arrow and "to-right" for the right arrow
+* `tbf-so-arrow` - class of arrows. Attribute "data-direction" is set to "to-left" for the left arrow and "to-right" for the right arrow
